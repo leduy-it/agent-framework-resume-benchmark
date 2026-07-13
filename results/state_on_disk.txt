@@ -1,0 +1,4 @@
+  File "<stdin>", line 7
+    print(f"   {tbl}: {c.execute(f'select count(*) from \"{tbl}\"').fetchone()[0]} rows")
+                                                                                        ^
+SyntaxError: f-string expression part cannot include a backslash

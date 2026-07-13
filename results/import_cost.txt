@@ -1,0 +1,5 @@
+framework     import_ms  peak_RSS_MB   modules
+-----------------------------------------------
+langgraph           224           68       907
+llamaindex           93           35       337
+agno                310           87       936

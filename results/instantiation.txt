@@ -1,0 +1,2 @@
+agno Agent() instantiation      : median =      4.2 us  (n=1000)
+langgraph StateGraph()+compile(): median =     58.1 us  (n=1000)

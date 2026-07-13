@@ -1,0 +1,60 @@
+════════════════════════════════════════════
+  langgraph
+════════════════════════════════════════════
+── run 1 (crash inside 'validate') ──
+  [langgraph] executing fetch
+  [langgraph] executing enrich
+  [langgraph] executing validate
+  [langgraph] SIGKILL inside validate
+   exit=0 (137 = SIGKILL)
+── run 2 (--resume, no crash) ──
+  [langgraph] executing validate
+  [langgraph] executing push
+  [langgraph] DONE trace=start|fetch|enrich|validate|push
+── LEDGER: how many times each step actually ran ──
+      1 enrich
+      1 fetch
+      1 push
+      2 validate
+
+════════════════════════════════════════════
+  llamaindex
+════════════════════════════════════════════
+── run 1 (crash inside 'validate') ──
+  [llamaindex] executing fetch
+  [llamaindex] executing enrich
+  [llamaindex] executing validate
+  [llamaindex] SIGKILL inside validate
+   exit=0 (137 = SIGKILL)
+── run 2 (--resume, no crash) ──
+  [llamaindex] executing enrich
+  [llamaindex] executing validate
+  [llamaindex] executing push
+  [llamaindex] DONE trace=start|fetch|enrich|validate|push
+── LEDGER: how many times each step actually ran ──
+      2 enrich
+      1 fetch
+      1 push
+      2 validate
+
+════════════════════════════════════════════
+  agno
+════════════════════════════════════════════
+── run 1 (crash inside 'validate') ──
+  [agno] executing fetch
+  [agno] executing enrich
+  [agno] executing validate
+  [agno] SIGKILL inside validate
+   exit=0 (137 = SIGKILL)
+── run 2 (--resume, no crash) ──
+  [agno] executing fetch
+  [agno] executing enrich
+  [agno] executing validate
+  [agno] executing push
+  [agno] DONE trace=start|fetch|enrich|validate|push
+── LEDGER: how many times each step actually ran ──
+      2 enrich
+      2 fetch
+      1 push
+      2 validate
+
